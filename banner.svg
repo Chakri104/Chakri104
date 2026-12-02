@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="'Arial Narrow','Helvetica Neue',Arial,sans-serif">
+  <rect width="1200" height="320" rx="18" fill="#141110"/>
+  <text x="60" y="100" fill="#f3ece8" font-size="84" font-weight="800" letter-spacing="-2">Chakradhar S</text>
+  <text x="62" y="142" fill="#f3ece8" font-size="26" font-weight="600">Data Engineer · batch &amp; streaming platforms</text>
+  <text x="62" y="174" fill="#9e928b" font-size="18">Kafka, Spark, Airflow, dbt, Snowflake, Databricks, AWS, Azure, Terraform</text>
+  <line x1="60" y1="230" x2="1140" y2="230" stroke="#4a403b" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#ff4a1c">
+    <circle r="5" cy="230"><animate attributeName="cx" from="60" to="1140" dur="6s" repeatCount="indefinite"/></circle>
+    <circle r="4" cy="230"><animate attributeName="cx" from="60" to="1140" dur="6s" begin="-0.75s" repeatCount="indefinite"/></circle>
+    <circle r="5" cy="230"><animate attributeName="cx" from="60" to="1140" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="230"><animate attributeName="cx" from="60" to="1140" dur="6s" begin="-2.25s" repeatCount="indefinite"/></circle>
+    <circle r="5" cy="230"><animate attributeName="cx" from="60" to="1140" dur="6s" begin="-3s" repeatCount="indefinite"/></circle>
+    <circle r="4" cy="230"><animate attributeName="cx" from="60" to="1140" dur="6s" begin="-3.75s" repeatCount="indefinite"/></circle>
+    <circle r="5" cy="230"><animate attributeName="cx" from="60" to="1140" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle>
+    <circle r="3" cy="230"><animate attributeName="cx" from="60" to="1140" dur="6s" begin="-5.25s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-size="17" text-anchor="middle">
+    <g transform="translate(330 230)"><rect x="-26" y="-20" width="52" height="40" rx="8" fill="#2a2320" stroke="#f3ece8" stroke-width="2"/><text y="48" fill="#f3ece8" font-weight="700">Flipkart</text><text y="70" fill="#9e928b">2022</text></g>
+    <g transform="translate(570 230)"><rect x="-26" y="-24" width="52" height="48" rx="8" fill="#2a2320" stroke="#f3ece8" stroke-width="2"/><text y="52" fill="#f3ece8" font-weight="700">PayPal</text><text y="74" fill="#9e928b">2023</text></g>
+    <g transform="translate(810 230)"><rect x="-26" y="-20" width="52" height="40" rx="8" fill="#2a2320" stroke="#f3ece8" stroke-width="2"/><text y="48" fill="#f3ece8" font-weight="700">MSc</text><text y="70" fill="#9e928b">2025</text></g>
+    <g transform="translate(1050 230)"><rect x="-26" y="-20" width="52" height="40" rx="8" fill="#ff4a1c"/><text y="48" fill="#ff4a1c" font-weight="700">Deloitte</text><text y="70" fill="#9e928b">2026</text></g>
+  </g>
+</svg>
